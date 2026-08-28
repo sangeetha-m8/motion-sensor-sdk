@@ -1,0 +1,14 @@
+build/
+build-*/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.out
+.cache/
+docs_html/
+.vs/
+.vscode/
+CMakeFiles/
+CMakeCache.txt

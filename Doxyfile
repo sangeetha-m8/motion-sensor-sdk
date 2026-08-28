@@ -1,0 +1,13 @@
+PROJECT_NAME           = "Motion Sensor SDK"
+PROJECT_BRIEF          = "Reference I2C motion-sensor SDK: portable core, three MCU ports, mock-bus tests"
+OUTPUT_DIRECTORY       = docs_html
+INPUT                  = include src docs/API.md docs/PORTING.md docs/getting-started.md
+FILE_PATTERNS          = *.h *.hpp *.md
+RECURSIVE              = YES
+USE_MDFILE_AS_MAINPAGE = docs/getting-started.md
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+EXTRACT_ALL             = YES
+EXTRACT_STATIC          = NO
+QUIET                   = YES
+WARN_IF_UNDOCUMENTED    = YES
